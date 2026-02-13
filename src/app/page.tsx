@@ -48,7 +48,7 @@ export default function CafePage() {
           background={{ variant: "sparkles-gradient" }}
           tag="Culinary Heritage"
           tagIcon={Coffee}
-          imageSrc="https://img.b2bpic.net/free-photo/cafe-with-burning-candles-tables_140725-7784.jpg"
+          imageSrc="https://img.b2bpic.net/free-photo/aerial-view-cup-coffee-table_53876-63269.jpg?id=3469517"
           imageAlt="Utopico Cafe interior with warm ambiance"
           buttons={[
             { text: "Explore Menu", href: "#menu" },
