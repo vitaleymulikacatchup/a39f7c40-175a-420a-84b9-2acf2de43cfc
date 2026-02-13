@@ -111,6 +111,7 @@ export default function CafePage() {
               id: "4",              value: "8/10",              description: "Customer satisfaction rating across all our specialty beverages and dishes"
             }
           ]}
+          metricsAnimation="slide-up"
           useInvertedBackground={false}
         />
       </div>
